@@ -22,6 +22,56 @@ const REPO = "https://github.com/gsaabogado/post-de-x-y-linkedin/tree/main";
 
 export const threads: Thread[] = [
   {
+    slug: "mexico-solar-tariffs",
+    date: "2026-11",
+    title: {
+      en: "Are electricity subsidies holding back solar in Mexico?",
+      es: "¿Los subsidios a la luz frenan los paneles solares en México?",
+    },
+    summary: {
+      en: "Almost every Mexican home pays a subsidised electricity tariff. At those prices a small solar system takes decades to pay for itself, and the subsidy is not aimed at the poorest.",
+      es: "Casi todos los hogares de México pagan la luz con una tarifa subsidiada. A esos precios, un sistema solar pequeño tarda décadas en pagarse, y el subsidio no se dirige a los más pobres.",
+    },
+    body: {
+      en: [
+        "Many governments keep household electricity cheap with subsidies. Could those subsidies be holding back the energy transition? Mexico suggests they can.",
+        "Mexico has vast solar resources, yet only 1.5% of its homes have solar panels. Even among the richest tenth of urban homes, only 2.3% had them in 2020.",
+        "The government, not the national power company (CFE), sets household tariffs, and its political goals can differ from CFE's. In December 2025, 99.9% of CFE's residential customers were on one of seven subsidised tariffs, assigned by local climate. On the most common one, the first 140 kWh a month cost about half the estimated unsubsidised price. Only heavy users pay the unsubsidised DAC tariff.",
+        "Why does this matter? Cheap power weakens the incentive to buy panels, to finance them, and to compete and innovate in selling them.",
+        "I calculated how long it takes the smallest system that installers usually sell (four panels, 2.4 kW, about 3,000 dollars) to pay for itself. The average home on tariff 1 would need 48 years, or 16 without the subsidy. Across all homes, in 7 out of 10 the panels would not pay for themselves within their usual 25-year warranty. Without the subsidy, 2 out of 10.",
+        "Does the subsidy at least help the poor? It depends on climate and consumption, not on income. The poorest 20% of homes receive 16% of it and the richest 20% receive 22%. It adds up to an estimated 99 billion pesos a year (5.8 billion dollars), enough for 1.9 million four-panel systems, more than three times the homes with panels today.",
+        "The answer is not to remove the subsidy but to target it. It is worth 2.7% of income for the poorest tenth of homes and 0.3% for the richest. If only the poorest 40% received it, the homes where panels do not pay back within 25 years would fall from 7 to 4 in 10, and CFE would have 64 billion pesos a year (3.7 billion dollars) more.",
+        "These are illustrative calculations with net metering, no batteries or maintenance, fixed consumption and an estimated 2026 installed price. Without a battery, panels do not protect against blackouts.",
+      ],
+      es: [
+        "Muchos gobiernos mantienen barata la luz de los hogares con subsidios. ¿Pueden esos subsidios frenar la transición energética? México sugiere que sí.",
+        "México tiene un enorme potencial solar, pero solo 1.5% de sus hogares tiene paneles solares. Incluso en el 10% de hogares urbanos de mayor ingreso, solo 2.3% tenía paneles en 2020.",
+        "El gobierno, no la CFE, fija las tarifas domésticas, y sus objetivos políticos pueden diferir de los de la empresa. En diciembre de 2025, 99.9% de los clientes residenciales de la CFE estaba en alguna de las siete tarifas subsidiadas, que se asignan según el clima de cada lugar. En la más común, los primeros 140 kWh del mes cuestan cerca de la mitad del precio estimado sin subsidio. Solo quienes consumen mucho pagan la tarifa DAC, que no tiene subsidio.",
+        "¿Por qué importa? La luz barata reduce el incentivo a comprar paneles, a financiarlos y a competir e innovar para venderlos.",
+        "Se calculó cuánto tarda en pagarse el sistema más pequeño que suelen vender las instaladoras (cuatro paneles, 2.4 kW, unos 51,700 pesos). El hogar promedio de tarifa 1 tardaría 48 años, o 16 sin subsidio. En 7 de cada 10 hogares del país, los paneles no se pagarían antes de los 25 años de su garantía. Sin subsidio, en 2 de cada 10.",
+        "¿Al menos ayuda a los más pobres? El subsidio depende del clima y del consumo, no del ingreso. El 20% de hogares más pobre recibe 16% y el 20% más rico, 22%. El subsidio estimado suma unos 99 mil millones de pesos al año, el costo de 1.9 millones de sistemas de cuatro paneles, más de tres veces los hogares que hoy tienen paneles.",
+        "No se trata de quitar el subsidio, sino de darlo a quien más lo necesita. Para el 10% más pobre vale 2.7% de su ingreso. Para el 10% más rico, 0.3%. Si solo lo recibiera el 40% más pobre, los paneles se pagarían antes de 25 años en 6 de cada 10 casas (no en 3), y sobrarían 64 mil millones de pesos al año que podrían ir a inversiones de la CFE.",
+        "Son cálculos ilustrativos con medición neta, sin baterías ni mantenimiento, con el consumo de cada hogar fijo y un precio de instalación estimado para 2026. Sin batería, los paneles no protegen de los apagones.",
+      ],
+    },
+    figures: [
+      { src: { en: "/images/data/tariffs-f1-en.webp", es: "/images/data/tariffs-f1-es.webp" },
+        alt: { en: "Urban homes with solar panels in Mexico by income decile, 2020, with reference lines for four countries", es: "Hogares urbanos con paneles en México por decil de ingreso, 2020, con líneas de cuatro países de referencia" } },
+      { src: { en: "/images/data/tariffs-f2-en.webp", es: "/images/data/tariffs-f2-es.webp" },
+        alt: { en: "Average electricity price by CFE tariff, summer and rest of the year, against the estimated unsubsidised tariff", es: "Precio promedio de la luz por tarifa de la CFE, verano y resto del año, contra la tarifa estimada sin subsidio" } },
+      { src: { en: "/images/data/tariffs-f3-en.webp", es: "/images/data/tariffs-f3-es.webp" },
+        alt: { en: "Years to recover a four-panel system by CFE tariff, at today's tariff and with no subsidy", es: "Años para recuperar un sistema de cuatro paneles por tarifa de la CFE, con la tarifa actual y sin subsidio" } },
+      { src: { en: "/images/data/tariffs-f4-en.webp", es: "/images/data/tariffs-f4-es.webp" },
+        alt: { en: "Homes by years to recover the investment in panels, current tariffs and estimated unsubsidised tariff", es: "Hogares según los años para recuperar la inversión en paneles, tarifas actuales y tarifa estimada sin subsidio" } },
+      { src: { en: "/images/data/tariffs-f5-en.webp", es: "/images/data/tariffs-f5-es.webp" },
+        alt: { en: "Share of the estimated subsidy received by each income decile", es: "Reparto del subsidio estimado por decil de ingreso" } },
+      { src: { en: "/images/data/tariffs-f6-en.webp", es: "/images/data/tariffs-f6-es.webp" },
+        alt: { en: "Estimated subsidy as a share of household income by income decile", es: "Subsidio estimado como porcentaje del ingreso del hogar por decil de ingreso" } },
+    ],
+    code: `${REPO}/08-mexico-solar-tariffs`,
+    sources: "Comisión Federal de Electricidad (CFE), tarifas 2026 y estadística Usuarios y Consumos por Municipio. Comisión Nacional de Energía (CNE), Tarifas Finales de Suministro Básico, septiembre de 2026. INEGI, ENIGH 2024, Censo de Población y Vivienda 2020 y Encuesta Intercensal 2025. Global Solar Atlas (Banco Mundial). Precios publicados por instaladoras mexicanas.",
+  },
+  {
     slug: "mexico-temperature-rainfall",
     date: "2026-11",
     title: {
