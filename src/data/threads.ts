@@ -22,6 +22,43 @@ const REPO = "https://github.com/gsaabogado/post-de-x-y-linkedin/tree/main";
 
 export const threads: Thread[] = [
   {
+    slug: "mexico-fertility-map",
+    date: "2026-12",
+    title: {
+      en: "Children per woman in Mexico, by municipality",
+      es: "Hijos por mujer en México, por municipio",
+    },
+    summary: {
+      en: "97.7% of Mexicans live in a municipality where women have fewer than 2.1 children. The few places above that level have less schooling and are more rural.",
+      es: "97.7% de la población de México vive en municipios con menos de 2.1 hijos por mujer. Los pocos lugares por encima de ese nivel tienen menos escolaridad y son más rurales.",
+    },
+    body: {
+      en: [
+        "97.7% of Mexicans live in a municipality where women have fewer than 2.1 children, the level that keeps a population stable in the long run.",
+        "I mapped children per woman in each of Mexico's 2,478 municipalities, using INEGI's Intercensal Survey 2025 (births of 2024). Only 235 municipalities (home to 2.3% of the population) report values at or above 2.1 children per woman. These municipalities are concentrated in lower-income regions like the southern states of Chiapas, Guerrero, and Oaxaca.",
+        "Recent research suggests that in Latin America, these low numbers may relate to women's schooling (Calles and Vogl, NBER 2026) and, in Mexico, poverty alleviation (Parker and Ryu, Population and Development Review 2023). In the United States, however, researchers suspect a shift in the priorities of younger generations, in their preferences for having children, their aspirations in life and their parenting norms (Kearney, Levine and Pardue, Journal of Economic Perspectives 2022).",
+        "Using these insights I plot the relationship between the municipal number of children per woman and four variables: women's schooling, poverty, rurality, and indigeneity. Where women have more schooling, fewer children are born (correlation of -0.80). Where life is more rural, more are born (0.68). Poverty (0.59) and the share of people who consider themselves indigenous (0.49) point the same way.",
+        "Notice that these relationships are by no means causal. They are just associations between municipalities that share certain characteristics. As in the rest of the world, it is worth asking what is leading Mexicans to have fewer and fewer children.",
+        "The level depends on the source. The survey puts the country as a whole at 1.23. The birth certificates of 2024 give 1.34, mostly because of the large cities. In the Chiapas highlands it is the other way round, possibly because of home births without a certificate.",
+      ],
+      es: [
+        "En México, 97.7% de la población vive en municipios con menos de 2.1 hijos por mujer (el nivel de reemplazo). Solo 235 de los 2,478 municipios tienen tasas de 2.1 o más, sobre todo en lugares de bajos recursos en Chiapas, Guerrero, Oaxaca y la sierra de Nayarit.",
+        "Con datos del INEGI y del CONEVAL se calculó la correlación de los hijos por mujer con cuatro variables: escolaridad femenina, pobreza, ruralidad y población indígena. Donde las mujeres estudian más, nacen menos hijos (correlación de −0.80). Donde la vida es más rural, nacen más (0.68). La pobreza (0.59) y la proporción de personas que se consideran indígenas (0.49) apuntan en la misma dirección.",
+        "Estas relaciones no son para nada causales, son simples correlaciones detrás de una compleja tendencia demográfica. Como en el resto del mundo, vale la pena preguntarnos qué está haciendo que los mexicanos decidamos tener cada vez menos hijos.",
+        "La investigación reciente da pistas. En América Latina pesa sobre todo la escolaridad de las mujeres (Calles y Vogl, NBER 2026). En México, Progresa, un programa contra la pobreza, redujo la fecundidad adolescente (Parker y Ryu, Population and Development Review 2023). En EE.UU., se sospecha un cambio de prioridades (Kearney, Levine y Pardue, Journal of Economic Perspectives 2022).",
+        "El nivel depende de la fuente. La encuesta da 1.23 para el país en conjunto. Los certificados de nacimiento de 2024 dan 1.34, sobre todo por las ciudades grandes. En los Altos de Chiapas es al revés, posiblemente por partos en casa sin certificado.",
+      ],
+    },
+    figures: [
+      { src: { en: "/images/data/fertility-f1-en.webp", es: "/images/data/fertility-f1-es.webp" },
+        alt: { en: "Map of children per woman in each Mexican municipality, 2024, in nine classes centred on 2.1", es: "Mapa de hijos por mujer en cada municipio de México, 2024, en nueve clases centradas en 2.1" } },
+      { src: { en: "/images/data/fertility-f2-en.webp", es: "/images/data/fertility-f2-es.webp" },
+        alt: { en: "Children per woman by municipality against women's schooling, poverty, rural share and indigenous share", es: "Hijos por mujer por municipio frente a escolaridad de las mujeres, pobreza, ruralidad y población indígena" } },
+    ],
+    code: `${REPO}/09-mexico-fertility-map`,
+    sources: "Instituto Nacional de Estadística y Geografía (INEGI), Encuesta Intercensal 2025 (principales resultados por localidad de 50 000 y más habitantes, 22 de septiembre de 2026), Marco Geoestadístico de la Encuesta Intercensal 2025 y Censo de Población y Vivienda 2020. Consejo Nacional de Evaluación de la Política de Desarrollo Social (CONEVAL), pobreza a nivel municipio 2020. Secretaría de Salud, Subsistema de Información sobre Nacimientos (SINAC), certificados de nacimiento 2024.",
+  },
+  {
     slug: "mexico-solar-tariffs",
     date: "2026-11",
     title: {
