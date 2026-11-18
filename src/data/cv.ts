@@ -181,6 +181,17 @@ export const grants: Grant[] = [
 
 export const awards: Award[] = [
   {
+    title: "Candidate, Mexican National System of Researchers (SNII)",
+    titleEs: "Candidato, Sistema Nacional de Investigadoras e Investigadores (SNII)",
+    body: "SECIHTI, Cátedras de la Diáspora Mexicana program, host institution CIDE",
+    bodyEs: "SECIHTI, programa Cátedras de la Diáspora Mexicana, institución de acogida CIDE",
+    year: "2027–2030",
+    paper: "",
+    coauthors: "",
+    coauthorsEs: "",
+    country: "Mexico",
+  },
+  {
     title: "Honorable Mention, Premio Banamex de Economía",
     titleEs: "Mención Honorífica, Premio Banamex de Economía",
     body: "Research category",
