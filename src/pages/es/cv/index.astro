@@ -123,7 +123,7 @@ const grantItems = grants.map((g) => ({
 }));
 
 const awardItems = awards.map((a) => ({
-  dates: a.year,
+  dates: translateDates(a.year),
   title: a.titleEs,
   subtitle: a.bodyEs,
   details: [a.paper, a.coauthorsEs].filter(Boolean),

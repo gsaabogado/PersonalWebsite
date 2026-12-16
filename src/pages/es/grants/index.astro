@@ -16,7 +16,7 @@ const grantItems = grants.map((g) => ({
 }));
 
 const awardItems = awards.map((a) => ({
-  dates: a.year,
+  dates: a.year.replace(/\bPresent\b/, "Presente"),
   title: a.titleEs,
   subtitle: a.bodyEs,
   details: [a.paper, a.coauthorsEs].filter(Boolean),

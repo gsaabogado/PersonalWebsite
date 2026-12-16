@@ -27,7 +27,7 @@ export const ui = {
     // About
     "about.label": "About me",
     "about.title": "Bridging econometrics and energy policy",
-    "about.p1": "I am a Postdoctoral Researcher at D-MTEC, ETH Zurich in Switzerland. My research sits at the intersection of applied econometrics and energy modeling.",
+    "about.p1": "I am a Postdoctoral Researcher at D-MTEC, ETH Zurich in Switzerland, and an Invited Researcher at J-PAL. My research sits at the intersection of applied econometrics and energy modeling.",
     "about.p2": "I use causal inference methods to study the effects of air pollution on human welfare, from court decisions in India to crime rates in Mexico City. I also design optimization and agent-based models to evaluate policies for decarbonizing energy systems.",
     "about.p3": "I hold a Ph.D. in Economics (Summa Cum Laude) from TU Berlin and have previously worked at the Bank of Mexico, CMCC Foundation, DIW Berlin, and the Hertie School of Governance.",
 
@@ -169,7 +169,7 @@ export const ui = {
     // About
     "about.label": "Sobre mí",
     "about.title": "Conectando econometría, investigación ambiental y política energética",
-    "about.p1": "Soy Investigador Postdoctoral en D-MTEC, ETH Zurich en Suiza. Mi investigación se encuentra en la intersección de la econometría aplicada y la modelación energética.",
+    "about.p1": "Soy Investigador Postdoctoral en D-MTEC, ETH Zurich en Suiza, e Investigador Invitado en J-PAL. Mi investigación se encuentra en la intersección de la econometría aplicada y la modelación energética.",
     "about.p2": "Utilizo métodos de inferencia causal para estudiar los efectos de la contaminación del aire en el bienestar humano, desde decisiones judiciales en India hasta tasas de criminalidad en la Ciudad de México. También diseño modelos de optimización y basados en agentes para evaluar políticas de descarbonización de sistemas energéticos.",
     "about.p3": "Tengo un Doctorado en Economía (Summa Cum Laude) de la TU Berlin y he trabajado anteriormente en el Banco de México, la Fundación CMCC, el DIW Berlin y la Hertie School of Governance.",
 

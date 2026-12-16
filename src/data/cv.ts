@@ -181,6 +181,17 @@ export const grants: Grant[] = [
 
 export const awards: Award[] = [
   {
+    title: "Invited Researcher, Abdul Latif Jameel Poverty Action Lab (J-PAL)",
+    titleEs: "Investigador Invitado, Abdul Latif Jameel Poverty Action Lab (J-PAL)",
+    body: "",
+    bodyEs: "",
+    year: "2026–Present",
+    paper: "",
+    coauthors: "",
+    coauthorsEs: "",
+    country: "",
+  },
+  {
     title: "Candidate, Mexican National System of Researchers (SNII)",
     titleEs: "Candidato, Sistema Nacional de Investigadoras e Investigadores (SNII)",
     body: "SECIHTI, Cátedras de la Diáspora Mexicana program, host institution CIDE",
